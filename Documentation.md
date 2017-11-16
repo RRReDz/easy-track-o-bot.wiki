@@ -38,6 +38,8 @@ Create a new username and password in Trackobot
 
 ### getStats
 
+Get the user’s statistics by deck, class, or for arena.
+
 **Parameters**
 
 -   `statsType` **any** Stats type - Allowed values: ['classes', 'decks', 'arena']
